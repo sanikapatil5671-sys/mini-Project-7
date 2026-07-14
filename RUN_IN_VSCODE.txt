@@ -1,0 +1,30 @@
+DOCUMENT SCANNER - VS CODE RUN STEPS
+
+1) Extract ZIP
+2) Open folder in VS Code
+3) Open Terminal in VS Code
+4) Create virtual environment:
+   python -m venv .venv
+
+5) Activate virtual environment:
+   Windows PowerShell:
+   .venv\Scripts\Activate.ps1
+
+   CMD:
+   .venv\Scripts\activate.bat
+
+6) Install packages:
+   python -m pip install --upgrade pip
+   python -m pip install -r requirements.txt
+
+7) Run web project:
+   python app.py
+
+8) Open browser:
+   http://127.0.0.1:5000
+
+Optional Desktop Tkinter mode:
+   python app.py --desktop
+
+Main code file: app.py
+Technologies used: Python, Flask, HTML, CSS, JavaScript, OpenCV, NumPy, Pandas, Matplotlib, Tkinter, SQLite.
